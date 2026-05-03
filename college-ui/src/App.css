@@ -1,0 +1,119 @@
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+}
+
+.App {
+  width: 100%;
+  max-width: 900px; /* Wider for better alignment */
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #1a73e8;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Fix for the white box and inputs */
+.college-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap if they run out of space */
+  gap: 15px;
+  width: 100%;
+  box-sizing: border-box; /* Includes padding in the width */
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.college-form input {
+  flex: 1;
+  min-width: 200px; /* Prevents them from getting too thin */
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.college-form button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap; /* Keeps text on one line */
+  transition: background 0.3s;
+}
+
+/* List container and items alignment */
+.college-list {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.college-list h2 {
+  color: #333;
+  border-bottom: 3px solid #1a73e8;
+  padding-bottom: 8px;
+  width: fit-content;
+  margin-bottom: 25px;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background: white;
+  margin-bottom: 15px;
+  padding: 20px 25px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+  border-left: 6px solid #1a73e8;
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* Text inside the list */
+.college-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.college-info strong {
+  font-size: 18px;
+  color: #1a73e8;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
